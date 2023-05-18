@@ -5,3 +5,15 @@
 3. Use the following examples to create questions.
 
 ## Examples
+**There are three types of question:**
+1. True or False
+2. Multiple Choice
+3. Text Input/Fill in the Blank
+### Understanding the Symbols
+- `&` is used to separate questions.
+- `$` is used to separate sections within a question.
+- `[]` is used to denote a list.
+- `;` is used to separate items in a list.
+### More Info
+Aside from the question type (Multi, TF, Text), there is no requirement on use of upper or lower case.
+### Question Types
