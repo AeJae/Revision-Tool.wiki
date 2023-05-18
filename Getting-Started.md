@@ -4,7 +4,7 @@
 2. Create a .txt file in the top level directory (same place as the README).
 3. Use the following examples to create questions.
 
-## Examples
+## Question Examples
 **There are three types of question:**
 1. True or False
 2. Multiple Choice
