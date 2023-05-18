@@ -15,7 +15,7 @@
 - `[]` is used to denote a list.
 - `;` is used to separate items in a list.
 ### More Info
-Aside from the question type (Multi, TF, Text), there is no requirement on use of upper or lower case.
+Aside from the question type (TF, Multi, Text), there is no requirement on use of upper or lower case.
 ### True or False
 `TF$<Source>$<Question>$<Correct Option>&`
 ```plaintext
