@@ -16,4 +16,8 @@
 - `;` is used to separate items in a list.
 ### More Info
 Aside from the question type (Multi, TF, Text), there is no requirement on use of upper or lower case.
-### Question Types
+### True or False
+`TF$<Source>$<Question>$<Correct Option>&`
+```plaintext
+TF$Lecture 7 Part 1$This is a repository.$True&
+```
