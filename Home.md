@@ -1,7 +1,7 @@
 # Welcome to the Revision Tool wiki!
 
 ### Installation Instructions
-1. Download the latest release [here.](https://github.com/AeJae/Revision-Tool/releases)
+1. Download the latest release [here.](https://github.com/AeJae/Revision-Tool/releases/latest)
 2. Extract the .zip file.
 
 **With this complete, you can move on to [creating a question bank.](https://github.com/AeJae/Revision-Tool/wiki/Getting-Started)**
