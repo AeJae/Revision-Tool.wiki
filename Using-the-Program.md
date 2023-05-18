@@ -5,7 +5,7 @@ Enter it on the new line, **excluding** the file extension.
 
 All interaction with the program is from Stdin (the command line interface) and _should_ be straight forward.
 
-As you personally chose the correct answers when [creating your question bank](https://github.com/AeJae/Revision-Questions/wiki/Getting-Started), and the format of them, it should all make sense to you.
+As you personally chose the correct answers when [creating your question bank](https://github.com/AeJae/Revision-Tool/wiki/Getting-Started), and the format of them, it should all make sense to you.
 
 ## Commands
 There are **two** commands available to you, one before starting questions, and two once you are answering them.
