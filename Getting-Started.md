@@ -14,10 +14,19 @@
 - `$` is used to separate sections within a question.
 - `[]` is used to denote a list.
 - `;` is used to separate items in a list.
+
 ### More Info
 Aside from the question type (TF, Multi, Text), there is no requirement on use of upper or lower case.
+
 ### True or False
 `TF$<Source>$<Question>$<Correct Option>&`
 ```plaintext
 TF$Lecture 7 Part 1$This is a repository.$True&
 ```
+
+### Multiple Choice
+`Multi$<Source>$<Question>$<Choices>$<Correct Choices>&`
+```plaintext
+Multi$Lecture 1 Part 1$Here are three options:$[Option 1;Option 2;Option 3]$[1;3]&
+```
+`<Choices>` and `<Correct Choices>` must always be in list form, even if there is only one option. `<Correct Choices>` must be an integer representing the correct item(s) from the `<Choices>` list. It is NOT zero indexed.
