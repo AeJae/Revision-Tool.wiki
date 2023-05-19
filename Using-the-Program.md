@@ -3,7 +3,7 @@ On running the program, you'll be asked to enter the name of the question bank f
 
 All interaction with the program is from Stdin (the command line interface) and _should_ be straight forward.
 
-As you personally chose the correct answers when [creating your question bank](https://github.com/AeJae/Revision-Tool/wiki/Getting-Started), as well as the format of them, it should all make sense to you.
+As you personally chose the correct answers when [creating your question bank](https://github.com/AeJae/Revision-Tool/wiki/Getting-Started#question-examples), as well as the format of them, it should all make sense to you.
 
 Any input will be considered an answer to the current question, unless it is a command. Information on how to use these is below.
 
