@@ -16,7 +16,7 @@ There are multiple commands available to you throughout usage of the program. So
 ### Available After Choosing a Question Bank
 - `-answer` Reveals the answer to the current question, then moves on to another. Usage of this has no affect on statistics.
 - `-skip` Skips the current question. Usage of this has no affect on statistics.
-- `-filter` Triggers the filter dialogue. You can then choose to see questions from a specified `<Source>`. More info up next.
+- `-filter` Triggers the filter dialogue. You can then choose to see questions from a specified [`<Source>`](https://github.com/AeJae/Revision-Tool/wiki/Getting-Started#true-or-false). More info up next.
 - `-stats` Reveals your current session statistics, such as percentage correct, total answered, and total correct questions.
 - `-reset filters` Removes the current filter. Can also be achieved through the filter dialogue, though this way is faster.
 - `-reset stats` Resets session statistics. Using this will add an invalidity notice to any statistics reports.
