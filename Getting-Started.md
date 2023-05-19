@@ -32,7 +32,7 @@ Multi$Lecture 1 Part 1$Here are three options:$[Option 1;Option 2;Option 3]$[1;3
 ### Text Input
 `Text$<Source>$<Question/Fill Blank>$<Correct Entries>&`
 ```plaintext
-Text$Lecture 5 Part 2$What is this question for?$[show;example;the readme]&
+Text$Lecture 5 Part 2$What is this question for?$[show;example;the wiki]&
 ```
 `<Correct Entries>` must always be in list form, even if there is only one option.
 
