@@ -19,7 +19,7 @@ There are multiple commands available to you throughout usage of the program. So
 - `-filter` Triggers the filter dialogue. This can then be used to filter questions to only ones that are from a specified `<Source>`. More info is in the next section.
 - `-stats` Reveals your current session statistics, such as mark (percentage correct), total answered questions, and total correct questions.
 - `-reset filters` Removes the current filter. Can also be achieved through the filter dialogue, though this way is faster.
-- `-reset stats` Resets the statistics for the session. Using this command will add an invalidity notice to any statistics reports.
+- `-reset stats` Resets session statistics. Using this will add an invalidity notice to any statistics reports.
 
 ### Available within the Filter Dialogue
 - `-back` Exits the filter dialogue without updating filters.
